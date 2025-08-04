@@ -1,12 +1,12 @@
 {
-  "homepage": "https://github.com/Mazhar9035/bg-remove:",
+  "homepage": " https://mazhar9035.github.io/bg-remove/",
   "name": "bg-remover",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
+    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
